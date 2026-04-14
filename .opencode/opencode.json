@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "loom-memory": {
+      "type": "local",
+      "command": ["npx", "tsx", "apps/mcp/src/index.ts"],
+      "enabled": true,
+      "env": {
+        "LOOM_API_URL": "https://api.loom-memory.fun"
+      }
+    }
+  }
+}
